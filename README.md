@@ -1,25 +1,32 @@
 # Python for Supply Chain
 
-Notebooks, slides and handouts for the course. A new week appears here before it starts.
+Notebooks and handouts for the course. The course ended on 18 December 2026, and everything is here.
 
 ## Start here
 
-Open `course_home/setup_guide.pdf` and set up your laptop once. It takes about 30 minutes.
+- New laptop? Open `course_home/setup_guide.pdf` and set it up once. It takes about 30 minutes.
+- What next? Open `course_home/course_report.pdf`: what we covered, a plan for the next 8 weeks, and free courses.
+- Your certificate is `course_home/certificate.pdf`.
 
 ## What is in each folder
 
 | Folder | What it holds |
 |---|---|
-| `course_home/` | Course outline, setup guide, glossary, templates and guides |
-| `data/` | The lesson data file and its description |
-| `work/` | Your own files from Session 3 on. They stay on your laptop |
-| `week_1_...` to `week_3_...` | One folder per session: notebook, slides (PDF), handout, recall questions |
+| `course_home/` | Course outline, setup guide, glossary, SQL guides, supply chain formulas, course report and certificate |
+| `data/` | The lesson data as a CSV file (pandas) and a SQLite database (SQL), and their description |
+| `work/` | Your own files from Session 6. They stay on your laptop |
+| `week_1_python_basics/` | Sessions 1 and 2: Python basics, loops and functions |
+| `week_2_sql/` | Sessions 3 and 4: SQL basics, then groups and joins |
+| `week_3_numpy_and_pandas/` | Sessions 5 and 6: NumPy and pandas, then cleaning, ABC analysis and charts |
 
-## Get the new files each week
+Each session folder has the notebook and a one-page handout. Sessions 1 and 2 also have slides (`deck.pdf`) and recall questions.
+Work through Sessions 3 to 6 in order: each exercise shows the expected answer, so you can check yourself.
+
+## Get the newest files
 
 1. Open GitHub Desktop and choose this repository.
 2. Click **Fetch origin**. If the button then says **Pull origin**, click it.
-3. The new week folder is now on your laptop. Open the folder in VS Code.
+3. The new files are now on your laptop. Open the folder in VS Code.
 
 ## Run a notebook
 
